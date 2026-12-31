@@ -1,0 +1,55 @@
+﻿[
+  {
+    "student_id": "STU-101",
+    "name": "Aarav Sen",
+    "degree": "M.Sc. Data Science",
+    "department": "Data Science",
+    "skills": ["Python", "NLP", "PyTorch", "Transformers", "Scikit-learn", "FastAPI"],
+    "interests": ["Natural Language Processing", "Text Classification", "Sentiment Analysis"],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Customer Support Ticket Classifier & Urgency Predictor",
+        "description": "Built a multi-class complaint classification and sentiment analysis pipeline on 85k+ support tickets using CatBoost, TF-IDF, and VADER sentiment scoring.",
+        "technologies": ["Python", "Scikit-learn", "CatBoost", "NLP", "Streamlit"]
+      },
+      {
+        "title": "Bengali STEM QA Benchmarking",
+        "description": "Evaluated 16+ open-source LLMs and SLMs on a 350-question Bengali technical QA dataset.",
+        "technologies": ["PyTorch", "Transformers", "Hugging Face"]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-102",
+    "name": "Ananya Das",
+    "degree": "B.Tech Computer Science",
+    "department": "CSE",
+    "skills": ["React", "Tailwind CSS", "TypeScript", "Node.js", "PostgreSQL"],
+    "interests": ["Frontend Engineering", "UI/UX", "Web Accessibility"],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Campus Event Portal",
+        "description": "Developed a responsive React dashboard with real-time notifications, RBAC, and event filtering.",
+        "technologies": ["React", "Tailwind CSS", "Node.js", "PostgreSQL"]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-103",
+    "name": "Rohan Verma",
+    "degree": "M.Sc. Computer Science",
+    "department": "Computer Science",
+    "skills": ["Python", "OpenCV", "YOLOv5", "PyTorch", "ONNX", "MediaPipe"],
+    "interests": ["Computer Vision", "Edge AI", "Real-Time Detection"],
+    "verified": false,
+    "projects": [
+      {
+        "title": "Edge AI Road Anomaly Detector",
+        "description": "Trained and quantized a YOLOv5 model to INT8 ONNX for real-time pothole detection on Raspberry Pi.",
+        "technologies": ["Python", "PyTorch", "YOLOv5", "OpenCV", "ONNX"]
+      }
+    ]
+  }
+]
