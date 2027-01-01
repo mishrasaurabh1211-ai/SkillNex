@@ -1,4 +1,4 @@
-﻿from fastapi.testclient import TestClient
+from fastapi.testclient import TestClient
 from app.main import app
 from app.services.ai_structurer import mask_sensitive_info
 
@@ -41,7 +41,7 @@ def test_match_candidates_ranking():
     assert res.status_code == 200
     matches = res.json()["matches"]
     assert len(matches) == 3
-    # Aarav Sen (STU-101) has the NLP/support-ticket project and should rank #1
-    assert matches[0]["student_id"] == "STU-101"
+    # Aarav Sen (STU-001) has the NLP/support-ticket project and should rank #1
+    assert matches[0]["student_id"] == "STU-001"
     assert matches[0]["match_score"] > matches[1]["match_score"]
     assert "NLP" in matches[0]["matched_skills"]
