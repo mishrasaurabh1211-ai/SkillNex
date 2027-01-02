@@ -1,4 +1,4 @@
-﻿import json
+import json
 import os
 import numpy as np
 from sentence_transformers import SentenceTransformer
@@ -65,8 +65,9 @@ def match_candidates(query_text: str, required_skills: list[str] | None = None, 
             tier = "Low"
 
         if overlap:
+            overlap_label = "verified skill overlap" if student.get("verified") else "skill overlap"
             explanation = (
-                f"{tier} semantic match ({match_pct}%) with verified skill overlap in "
+                f"{tier} semantic match ({match_pct}%) with {overlap_label} in "
                 f"{', '.join(overlap)}."
             )
         else:

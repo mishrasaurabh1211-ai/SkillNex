@@ -34,14 +34,23 @@ def structure_problem(raw_description: str, company_name: str | None = None, dom
         raise RuntimeError("GEMINI_API_KEY is missing. Add it to backend/.env")
 
     masked_text, redacted_entities = mask_sensitive_info(raw_description)
+    masked_company, company_entities = (
+        mask_sensitive_info(company_name) if company_name else ("Not specified", [])
+    )
+    masked_domain, domain_entities = (
+        mask_sensitive_info(domain) if domain else ("Not specified", [])
+    )
+    redacted_entities = list(
+        dict.fromkeys(redacted_entities + company_entities + domain_entities)
+    )
 
     client = genai.Client(api_key=api_key)
     prompt = f"""You are an AI academic-industry project architect for SKILLNEX.
 Convert the following informal industry problem into a clear, structured academic project brief.
 Include clarifying questions wherever key details (data format, timeline, scale, or success metrics) are missing.
 
-Company: {company_name or "Not specified"}
-Domain hint: {domain or "Not specified"}
+Company: {masked_company}
+Domain hint: {masked_domain}
 Problem Description:
 {masked_text}
 """
