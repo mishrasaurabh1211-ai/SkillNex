@@ -1,0 +1,14 @@
+PROB-001 (FinServe Retail Bank — NLP / ML + PII Demo):
+We receive around 4,000 customer complaints every week via email and web forms (e.g., escalations from priya.test@example.com or phone +91-9876543210). Right now our staff reads them manually, which delays urgent fraud or billing escalations. We want a system that automatically classifies each complaint, detects angry/negative sentiment, flags high-priority cases, and shows a simple dashboard for branch managers. Contact our ops lead at ops-lead@finserve-demo.example before sharing logs.
+
+PROB-002 (EastCoast Logistics — Time Series / Forecasting):
+Our regional warehouses constantly either run out of fast-moving items or overstock slow ones during festive months. We have 3 years of weekly dispatch spreadsheets and want a forecasting tool that predicts the next 8 weeks of demand per SKU and alerts planners when stockout risk crosses a threshold.
+
+PROB-003 (PrecisionParts Mfg. — Computer Vision / Edge AI):
+Our assembly line inspects metal fasteners and small PCBs by eye, and tired shifts miss hairline cracks or missing solder joints. We'd like a lightweight camera-based prototype that runs on modest hardware, flags defective units in real time, and logs images for supervisor review.
+
+PROB-004 (EduPulse Learning — GenAI / Semantic Search):
+Students waste hours hunting through hundreds of lecture slides and PDFs to find explanations for specific exam concepts. We want an AI assistant where students can ask natural-language questions and get concise answers strictly grounded in our uploaded PDFs, complete with exact page citations and a warning when the notes don't cover the question.
+
+PROB-005 (ClearShield InsurTech — Cybersecurity / PII Demo):
+Before our analysts share claims text with external academic partners (sent via claims-review@clearshield-demo.example, backup desk +91-9123456789), we need a quick automated check that spots and masks sensitive personal details—such as claimant email rahul.sample@example.com, phone +91-9000011223, ID numbers, and names—and generates a risk summary report so nothing confidential leaks out.
