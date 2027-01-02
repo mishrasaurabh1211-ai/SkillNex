@@ -1,0 +1,566 @@
+[
+  {
+    "student_id": "STU-001",
+    "name": "Aarav Sen",
+    "degree": "M.Sc. Data Science",
+    "department": "Data Science",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "SQL",
+      "Scikit-learn",
+      "Hugging Face"
+    ],
+    "interests": [
+      "Natural Language Processing",
+      "Customer Analytics",
+      "Applied ML"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Support Ticket Triage & Sentiment Engine",
+        "description": "Built a multi-class complaint classifier and sentiment scorer on 45,000 synthetic support logs, achieving 88% macro F1 and cutting manual routing time in simulation.",
+        "technologies": [
+          "Python",
+          "Scikit-learn",
+          "TF-IDF",
+          "Hugging Face",
+          "SQL"
+        ]
+      },
+      {
+        "title": "Multilingual News Summarizer",
+        "description": "Fine-tuned a compact transformer model to summarize English and Bengali news articles into 3-bullet digests with ROUGE evaluation.",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "Transformers",
+          "FastAPI"
+        ]
+      },
+      {
+        "title": "Churn Prediction Dashboard",
+        "description": "Trained gradient-boosted models to flag at-risk telecom subscribers and visualized key retention drivers for non-technical managers.",
+        "technologies": [
+          "Python",
+          "XGBoost",
+          "Pandas",
+          "Streamlit"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-002",
+    "name": "Meera Iyer",
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science & Engg.",
+    "skills": [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs"
+    ],
+    "interests": [
+      "Full-Stack Web Apps",
+      "UI/UX Engineering",
+      "EdTech"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Campus Resource Booking Portal",
+        "description": "Designed a responsive web app enabling students and faculty to browse labs, check real-time slot availability, and submit booking requests.",
+        "technologies": [
+          "React.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "Accessible Exam Prep Interface",
+        "description": "Developed a keyboard-friendly mock test UI with timer controls, question bookmarking, and instant analytics charts.",
+        "technologies": [
+          "React.js",
+          "Tailwind CSS",
+          "Chart.js",
+          "Node.js"
+        ]
+      },
+      {
+        "title": "Interactive Project Evaluation Matrix",
+        "description": "Built a reusable comparison table UI allowing reviewers to filter team submissions, inspect scores, and toggle mock feedback drawers.",
+        "technologies": [
+          "React.js",
+          "Tailwind CSS",
+          "TypeScript"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-003",
+    "name": "Rohan Kulkarni",
+    "degree": "M.Sc. Data Science",
+    "department": "Data Science",
+    "skills": [
+      "Python",
+      "R",
+      "Time Series (ARIMA/GARCH)",
+      "SQL",
+      "Tableau",
+      "PyTorch"
+    ],
+    "interests": [
+      "Financial Forecasting",
+      "Risk Modeling",
+      "Predictive Analytics"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Equity Volatility Forecasting Pipeline",
+        "description": "Compared ARIMA, GARCH(1,1), and Random Forest rolling backtests on index returns using RMSE, MAE, and Diebold-Mariano tests.",
+        "technologies": [
+          "Python",
+          "R",
+          "statsmodels",
+          "fGarch",
+          "scikit-learn"
+        ]
+      },
+      {
+        "title": "Retail Demand Forecasting System",
+        "description": "Built a weekly SARIMA demand model across 12 store SKUs to reduce stockout risk and visualize reorder alerts in Tableau.",
+        "technologies": [
+          "R",
+          "Python",
+          "SQL",
+          "Tableau"
+        ]
+      },
+      {
+        "title": "Credit Default Scorecard",
+        "description": "Implemented logistic regression and WoE binning on historical loan data with ROC-AUC tracking and regulatory-style reporting.",
+        "technologies": [
+          "Python",
+          "Pandas",
+          "Scikit-learn",
+          "SQL"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-004",
+    "name": "Ananya Das",
+    "degree": "B.Tech Electronics & Comm.",
+    "department": "ECE",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "MediaPipe",
+      "C++",
+      "Raspberry Pi"
+    ],
+    "interests": [
+      "Computer Vision",
+      "Edge AI",
+      "Healthcare Imaging"
+    ],
+    "verified": false,
+    "projects": [
+      {
+        "title": "PCB Defect Detection on Edge Devices",
+        "description": "Trained a lightweight YOLO-based computer vision pipeline to detect missing solder joints on printed circuit boards in real time.",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "Raspberry Pi"
+        ]
+      },
+      {
+        "title": "Posture & Ergonomics Monitor",
+        "description": "Used MediaPipe pose estimation to detect slouching during long study sessions and emit non-intrusive desk alerts.",
+        "technologies": [
+          "Python",
+          "OpenCV",
+          "MediaPipe"
+        ]
+      },
+      {
+        "title": "Document Layout Scanner",
+        "description": "Implemented OpenCV perspective correction and thresholding to turn skewed phone photos of printed forms into clean PDFs.",
+        "technologies": [
+          "Python",
+          "OpenCV",
+          "NumPy"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-005",
+    "name": "Kabir Sharma",
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science & Engg.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "Redis",
+      "PostgreSQL",
+      "Linux",
+      "Git"
+    ],
+    "interests": [
+      "Backend Architecture",
+      "Distributed Systems",
+      "MLOps"
+    ],
+    "verified": false,
+    "projects": [
+      {
+        "title": "High-Throughput PDF Ingestion API",
+        "description": "Built an async FastAPI microservice with Redis task queues and Docker Compose to parse uploaded PDFs and return structured JSON.",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "Redis",
+          "Docker",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "Automated Model Serving Pipeline",
+        "description": "Containerized a scikit-learn inference service with health checks, structured logging, and GitHub Actions CI.",
+        "technologies": [
+          "Docker",
+          "FastAPI",
+          "GitHub Actions",
+          "Linux"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-006",
+    "name": "Sneha Mukherjee",
+    "degree": "M.Sc. Cybersecurity",
+    "department": "Computer Science",
+    "skills": [
+      "Python",
+      "Network Security",
+      "SIEM",
+      "Penetration Testing",
+      "SQL",
+      "Regex/PII Masking"
+    ],
+    "interests": [
+      "Data Privacy",
+      "Digital Forensics",
+      "Threat Intelligence"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Automated PII Redaction Utility",
+        "description": "Created a regex and NER-based preprocessing tool that masks emails, phone numbers, Aadhaar-like patterns, and bank IDs in text datasets.",
+        "technologies": [
+          "Python",
+          "spaCy",
+          "Regex",
+          "Presidio"
+        ]
+      },
+      {
+        "title": "Phishing URL Classifier",
+        "description": "Engineered lexical and domain-age features to classify suspicious URLs with a browser-extension prototype.",
+        "technologies": [
+          "Python",
+          "Scikit-learn",
+          "JavaScript",
+          "FastAPI"
+        ]
+      },
+      {
+        "title": "Campus Network Log Anomaly Detector",
+        "description": "Applied isolation forests to simulated firewall logs to surface brute-force login bursts and unusual outbound traffic.",
+        "technologies": [
+          "Python",
+          "SQL",
+          "Pandas",
+          "Scikit-learn"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-007",
+    "name": "Vikram Nair",
+    "degree": "B.Tech Mechanical (AI Minor)",
+    "department": "Mechanical & AI",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Sensor Fusion",
+      "Pandas",
+      "Power BI",
+      "IoT"
+    ],
+    "interests": [
+      "Predictive Maintenance",
+      "Industrial IoT",
+      "Smart Manufacturing"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Motor Bearing Fault Predictor",
+        "description": "Analyzed vibration time-series sensor data using FFT features and deep learning to predict bearing wear 48 hours early.",
+        "technologies": [
+          "Python",
+          "TensorFlow",
+          "NumPy",
+          "Pandas"
+        ]
+      },
+      {
+        "title": "Smart Warehouse Energy Dashboard",
+        "description": "Built a Power BI monitor aggregating simulated HVAC and conveyor power readings to highlight off-peak waste.",
+        "technologies": [
+          "Power BI",
+          "SQL",
+          "Python",
+          "IoT Sensors"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-008",
+    "name": "Ishita Banerjee",
+    "degree": "M.Sc. Statistics",
+    "department": "Statistics",
+    "skills": [
+      "R",
+      "Python",
+      "Bayesian Inference",
+      "Survival Analysis",
+      "Excel",
+      "SQL"
+    ],
+    "interests": [
+      "Biostatistics",
+      "Clinical Data Modeling",
+      "A/B Testing"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Patient Readmission Risk Model",
+        "description": "Applied survival analysis and Cox proportional hazards regression on anonymized clinical records to estimate 30-day readmission risk.",
+        "technologies": [
+          "R",
+          "survival package",
+          "SQL",
+          "ggplot2"
+        ]
+      },
+      {
+        "title": "Bayesian A/B Testing Toolkit",
+        "description": "Built a notebook toolkit comparing frequentist p-values and Bayesian posterior probabilities for conversion experiments.",
+        "technologies": [
+          "R",
+          "Python",
+          "PyMC",
+          "Jupyter"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-009",
+    "name": "Devansh Patel",
+    "degree": "B.Tech Information Tech.",
+    "department": "Information Technology",
+    "skills": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "React Native",
+      "REST APIs",
+      "Figma"
+    ],
+    "interests": [
+      "Mobile App Development",
+      "Accessibility",
+      "Consumer Apps"
+    ],
+    "verified": false,
+    "projects": [
+      {
+        "title": "Campus Canteen Pre-Order App",
+        "description": "Launched a cross-platform mobile app allowing students to pre-order meals between lectures and track pickup queues.",
+        "technologies": [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Figma"
+        ]
+      },
+      {
+        "title": "Offline Flashcard Study Companion",
+        "description": "Created a spaced-repetition mobile app working offline with local SQLite storage and progress streaks.",
+        "technologies": [
+          "React Native",
+          "SQLite",
+          "JavaScript"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-010",
+    "name": "Priya Menon",
+    "degree": "M.Tech Artificial Intelligence",
+    "department": "AI & Robotics",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LangChain",
+      "Vector DBs (FAISS)",
+      "RAG",
+      "FastAPI"
+    ],
+    "interests": [
+      "Generative AI",
+      "Semantic Search",
+      "Autonomous Agents"
+    ],
+    "verified": true,
+    "projects": [
+      {
+        "title": "Academic Paper RAG Assistant",
+        "description": "Built a retrieval-augmented QA pipeline indexing 500 arXiv PDFs in FAISS with citation snippets and hallucination checks.",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "LangChain",
+          "FAISS",
+          "FastAPI"
+        ]
+      },
+      {
+        "title": "Semantic Resume-to-Role Matcher",
+        "description": "Implemented bi-encoder Sentence Transformer embeddings with cosine similarity and skill-gap explanations.",
+        "technologies": [
+          "Python",
+          "Sentence Transformers",
+          "FAISS",
+          "FastAPI"
+        ]
+      },
+      {
+        "title": "Prompt Evaluation Harness",
+        "description": "Designed an automated test harness scoring LLM JSON outputs against Pydantic schemas for reliability.",
+        "technologies": [
+          "Python",
+          "Pydantic",
+          "Gemini API",
+          "pytest"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-011",
+    "name": "Siddharth Verma",
+    "degree": "BBA (Business Analytics)",
+    "department": "Management",
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Python (Basics)",
+      "Tableau",
+      "Market Research"
+    ],
+    "interests": [
+      "Product Analytics",
+      "Supply Chain Dashboards",
+      "Strategy"
+    ],
+    "verified": false,
+    "projects": [
+      {
+        "title": "Regional Supply Chain KPI Suite",
+        "description": "Consolidated distributor lead-time, fill-rate, and freight cost spreadsheets into an interactive executive Power BI dashboard.",
+        "technologies": [
+          "Power BI",
+          "SQL",
+          "Excel"
+        ]
+      },
+      {
+        "title": "E-Commerce Basket Analysis",
+        "description": "Performed Apriori association rule mining on retail invoices to identify high-lift product bundling opportunities.",
+        "technologies": [
+          "Python",
+          "Pandas",
+          "mlxtend",
+          "Tableau"
+        ]
+      }
+    ]
+  },
+  {
+    "student_id": "STU-012",
+    "name": "Neha Roy",
+    "degree": "B.Sc. Computer Science",
+    "department": "Computer Science",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "HTML/CSS",
+      "Django",
+      "SQLite",
+      "Scikit-learn"
+    ],
+    "interests": [
+      "Web Development",
+      "Recommender Systems",
+      "EdTech"
+    ],
+    "verified": false,
+    "projects": [
+      {
+        "title": "Book & Course Recommender",
+        "description": "Built a content-based filtering web app helping undergraduates discover elective courses based on syllabus similarity.",
+        "technologies": [
+          "Python",
+          "Django",
+          "Scikit-learn",
+          "SQLite"
+        ]
+      },
+      {
+        "title": "Club Event Attendance Tracker",
+        "description": "Created a lightweight QR check-in portal for student society workshops with CSV attendance exports.",
+        "technologies": [
+          "JavaScript",
+          "HTML/CSS",
+          "Django",
+          "SQLite"
+        ]
+      }
+    ]
+  }
+]
